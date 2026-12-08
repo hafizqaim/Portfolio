@@ -23,15 +23,17 @@ const metricCards = [
 const ticker = [
   'PyTorch',
   'Computer Vision',
-  'RAG & LLMs',
+  'RAG & Agents',
   'MLOps',
   'FastAPI',
   'AWS',
   'YOLOv8',
   'LangChain',
   'Qdrant',
+  'Kafka & Spark',
   'Docker',
   'Airflow',
+  'Selenium',
   'DICOM',
 ]
 

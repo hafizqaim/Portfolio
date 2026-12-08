@@ -1,6 +1,7 @@
 import { profile } from '../data/profile'
 import { Section, SectionHead, RichText } from './Section'
 import Reveal from './Reveal'
+import { AwardIcon } from './icons'
 
 const profileRows = [
   ['Role', profile.role],
@@ -61,6 +62,21 @@ export default function About() {
               <div className="font-mono text-[11px] tracking-widest text-violet uppercase">Positioning</div>
               <p className="mt-2 text-sm leading-6 text-muted">{profile.status}</p>
             </div>
+
+            <a
+              href={profile.certification.url}
+              target="_blank"
+              rel="noopener"
+              className="group mt-2.5 flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[.03] p-4 transition hover:border-violet/30 hover:bg-white/[.06]"
+            >
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-cyan/25 bg-cyan/5 text-cyan">
+                <AwardIcon width={16} height={16} />
+              </span>
+              <span className="min-w-0">
+                <div className="truncate text-sm font-semibold text-ink">{profile.certification.name}</div>
+                <div className="font-mono text-[11px] text-faint">{profile.certification.issuer} · verify</div>
+              </span>
+            </a>
           </aside>
         </Reveal>
       </div>

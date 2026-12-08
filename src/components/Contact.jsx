@@ -1,10 +1,11 @@
 import { profile } from '../data/profile'
 import Reveal from './Reveal'
 import ContactForm from './ContactForm'
-import { DownloadIcon, GitHubIcon, LinkIcon, LinkedInIcon, MailIcon } from './icons'
+import { DownloadIcon, GitHubIcon, LinkIcon, LinkedInIcon, MailIcon, PhoneIcon } from './icons'
 
 const links = [
   { label: 'Email', href: `mailto:${profile.links.email}`, Icon: MailIcon },
+  { label: 'Phone', href: `tel:${profile.links.phone.replace(/[^+\d]/g, '')}`, Icon: PhoneIcon },
   { label: 'GitHub', href: profile.links.github, Icon: GitHubIcon, ext: true },
   { label: 'LinkedIn', href: profile.links.linkedin, Icon: LinkedInIcon, ext: true },
   { label: 'Linktree', href: profile.links.linktree, Icon: LinkIcon, ext: true },
